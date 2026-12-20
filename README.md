@@ -16,9 +16,6 @@ A stylized VR shooting range developed in **Unity 2022.3 (URP)** using **OpenXR*
 | Fire Bullet | Trigger | Left Mouse Click |
 | Manual Reload | Primary Button (A / X) | `R` |
 
-## Deliverables
-- **Demo Video:** *(paste your YouTube/Drive link here)*
-- **Windows Build (`.exe`):** *(paste your GitHub Release / Drive link here)*
 
 ## How to Run Locally
 1. Clone this repository.
